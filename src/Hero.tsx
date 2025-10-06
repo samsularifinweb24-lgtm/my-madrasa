@@ -55,6 +55,7 @@ export default function Hero({ isDark, toggle }: HeroProps) {
 
       {/* Hero Content */}
       <div className="relative z-10 flex flex-col items-center text-center px-4">
+       
         <h1 className="text-5xl sm:text-6xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-yellow-400 via-pink-400 to-purple-400 animate-float drop-shadow-2xl">
           ✨ মাদরাসাতুস সুন্নাহ ✨
         </h1>
